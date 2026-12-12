@@ -14,7 +14,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Revenue-Recognition-Automation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Revenue-Recognition-Automation?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Revenue-Recognition-Automation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Revenue-Recognition-Automation?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Revenue-Recognition-Automation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Revenue-Recognition-Automation?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Revenue-Recognition-Automation/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Revenue-Recognition-Automation?style=flat-square&color=green" alt="License" /></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github&color=181717" /></a>
@@ -68,7 +68,7 @@ The **Revenue Recognition Automation** market is estimated at **$2.5–3.2B TAM 
 
 ## Open-Source GitHub Projects ⭐
 
-| Stars | Project | Description |
+| GitHub_Stars | Project | Description |
 |-------|---------|-------------|
 | [![Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** | High-performance, mission-critical open-source financial accounting database delivering strict double-entry immutability and ultra-high-throughput clearing for usage-based revenue events. |
 | [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) | **[n8n](https://github.com/n8n-io/n8n)** | Fair-code/open-source workflow automation tool connecting CRM closed-won deals, Lago/Stripe subscription webhooks, and ERP deferred revenue journal entries. |
@@ -90,7 +90,7 @@ The **Revenue Recognition Automation** market is estimated at **$2.5–3.2B TAM 
 | [![Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers) | **[Tryton](https://github.com/tryton/tryton)** | Modular, three-tier open-source enterprise platform offering rigorous double-entry accounting, analytic cost/revenue centers, and scheduled deferral journals. |
 | [![Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers) | **[GnuCash](https://github.com/Gnucash/gnucash)** | Established desktop double-entry accounting supporting scheduled recurring deferred-to-earned revenue split transactions. |
 
-> **Sorting**: By GitHub stars (descending). Badges link to each repo's stargazers page. Star counts are live.
+> **Sorting**: By GitHub_Stars (descending). Badges link to each repo's stargazers page. Stars_Counts are live.
 
 ### Additional Strong Open-Source Options
 
@@ -112,7 +112,7 @@ The **Revenue Recognition Automation** market is estimated at **$2.5–3.2B TAM 
 2. Add your entry in the appropriate section (SaaS or Open-Source)
 3. Keep descriptions factual, concise, and link to official sites
 4. For SaaS: include pricing, free tier/trial, and company size
-5. For Open-Source: ensure the GitHub link is correct (star badge auto-updates)
+5. For Open-Source: ensure the GitHub link is correct (Stars_Badge auto-updates)
 6. Submit a PR
 
 ---
